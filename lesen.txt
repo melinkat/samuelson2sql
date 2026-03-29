@@ -1,0 +1,22 @@
+Kakom2sql version vom 26.2.2026
+ Das Lesen der .ini ist jetzt robuster
+
+
+Arbeitszeit:
+Samuelson2sql.ini ergänzen:
+
+# ======= fuer Arbeitszeiterfassung  ===========================
+DatabaseArbeitszeit=Arbeitsbeginn
+KarenzZeit=5
+DatabaseArbeitszeitErfassung=Arbeitszeit
+
+
+Arbeitszeit.exe kann mit Parametern gestartet werden:
+
+    Standard		python arbeitszeit.py	                Ohne Argument wird automatisch nur gestern verarbeitet.
+    Einzelner Tag	python arbeitszeit.py 2026-02-20	Verarbeitet exakt diesen einen Tag.
+    Zeitraum		python arbeitszeit.py ab2026-02-01	Verarbeitet alle Tage vom 01.02.2026 bis gestern.
+
+Soll das Eintragen der arbeitszeit von Samuelson in die samuelson2sql.exe integriert werden?
+
+Grundsätzlich müssen alle gelieferten programme im gleichen Ordner bleiben (es wird die sasmuelson2sql.ini benutzt)
