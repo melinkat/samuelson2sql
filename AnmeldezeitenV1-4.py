@@ -78,7 +78,7 @@ def fetch_api_data(endpoint: str, filter_query: str = "") -> List[Dict[str, Any]
 # --- KI-Abfrage  -----
 from google import genai
 def ki_abfrage(html_tabelle):
-    MY_API_KEY = "AIzaSyAlNPBIgUQp-TPjKOHpRyUEzo1c4MlxZzE"
+    MY_API_KEY = common.GetProfile("APIKey", "")
     client = genai.Client(api_key=MY_API_KEY)
     prompt = common.GetProfile("KI_PROMPTS.filial_analyse", "Mache nichts") + html_tabelle
     
